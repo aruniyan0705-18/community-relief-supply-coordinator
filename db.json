@@ -1,0 +1,132 @@
+{
+  "shelters": [
+    {
+      "id": "1",
+      "name": "Government School Relief Camp",
+      "location": "Erode",
+      "capacity": 200,
+      "priority": "High"
+    },
+    {
+      "id": "2",
+      "name": "Community Hall Shelter",
+      "location": "Perundurai",
+      "capacity": 150,
+      "priority": "High"
+    },
+    {
+      "id": "3",
+      "name": "Government College Camp",
+      "location": "Bhavani",
+      "capacity": 300,
+      "priority": "High"
+    },
+    {
+      "id": "4",
+      "name": "Community Center",
+      "location": "Gobichettipalayam",
+      "capacity": 100,
+      "priority": "Low"
+    },
+    {
+      "id": "5",
+      "name": "New Community Relief Camp",
+      "location": "Ramanathapuram",
+      "capacity": 300,
+      "priority": "High"
+    },
+    {
+      "id": "6",
+      "name": "New Community",
+      "location": "Paramakudi",
+      "capacity": 500,
+      "priority": "High"
+    },
+    {
+      "id": "7",
+      "name": "Arun",
+      "location": "Paramakudi",
+      "capacity": 200,
+      "priority": "Medium"
+    },
+    {
+      "name": "ARUN IYAN",
+      "location": "Ramanathapuram",
+      "capacity": 100,
+      "priority": "Low",
+      "id": "8"
+    }
+  ],
+  "supplies": [
+    {
+      "id": "1",
+      "shelterId": "1",
+      "item": "Food Pack",
+      "required": 200,
+      "delivered": 200
+    },
+    {
+      "id": "2",
+      "shelterId": "1",
+      "item": "Medical Kit",
+      "required": 50,
+      "delivered": 50
+    },
+    {
+      "id": "3",
+      "shelterId": "2",
+      "item": "Food Pack",
+      "required": 150,
+      "delivered": 123
+    },
+    {
+      "id": "4",
+      "shelterId": "3",
+      "item": "Food",
+      "required": 100,
+      "delivered": 100
+    },
+    {
+      "id": "5",
+      "shelterId": "4",
+      "item": "Food",
+      "required": 300,
+      "delivered": 300
+    },
+    {
+      "shelterId": "5",
+      "item": "food",
+      "required": 100,
+      "delivered": 0,
+      "id": "6"
+    },
+    {
+      "shelterId": null,
+      "item": "Medical Kit",
+      "required": 29,
+      "delivered": 0,
+      "id": "8mBZ5d7MKMc"
+    },
+    {
+      "shelterId": 7,
+      "item": "vegtable",
+      "required": 200,
+      "delivered": 0,
+      "id": "kzBk8eJ9hws"
+    },
+    {
+      "shelterId": 6,
+      "item": "water",
+      "required": 150,
+      "delivered": 0,
+      "id": "QEQNz6IleY8"
+    },
+    {
+      "shelterId": 8,
+      "item": "vegtable",
+      "required": 50,
+      "delivered": 0,
+      "id": "2gxsiiqTneg"
+    }
+  ]
+}
